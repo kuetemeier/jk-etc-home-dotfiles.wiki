@@ -1,1 +1,1 @@
-Welcome to the etc-home-dotfiles wiki!
+Welcome to the jk-etc-home-dotfiles wiki!
